@@ -3,10 +3,10 @@
   "revitVersion": "2025",
   "latestVersion": "1.0.4",
   "minimumVersion": "1.0.1",
-  "releaseDate": "2026-12-10",
+  "releaseDate": "2026-12-11",
   "mandatory": false,
-  "downloadUrl": "",
-  "sha256": "",
-  "releaseNotes": "Teste controlado de notificacao automatica.",
+  "downloadUrl": "https://github.com/elvisfernandess/IrrigationPlugin-Updates/releases/download/v1.0.4-test/IrrigationPlugin_Teste.txt",
+  "sha256": "4E11CFBA0C0EAD0ED6FF31ED7BF74C0C7DF4A444FEF6ABF5831EB19C51BF51E8",
+  "releaseNotes": "Teste controlado de download e integridade SHA-256.",
   "enabled": true
 }
