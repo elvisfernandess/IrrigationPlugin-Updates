@@ -5,8 +5,8 @@
   "minimumVersion": "1.0.1",
   "releaseDate": "2026-12-11",
   "mandatory": false,
-  "downloadUrl": "https://github.com/elvisfernandess/IrrigationPlugin-Updates/releases/download/v1.0.4-test/IrrigationPlugin_Teste.txt",
-  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
-  "releaseNotes": "Teste controlado de rejeicao por SHA-256 incorreto.",
+  "downloadUrl": "https://github.com/elvisfernandess/IrrigationPlugin-Updates/releases/download/v1.0.4-test/IrrigationPlugin_Teste_100MB.bin",
+  "sha256": "20492A4D0D84F8BEB1767F6616229F85D44C2827B64BDBFB260EE12FA1109E0E",
+  "releaseNotes": "Teste controlado de progresso e cancelamento do download.",
   "enabled": true
 }
