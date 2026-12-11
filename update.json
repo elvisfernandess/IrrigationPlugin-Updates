@@ -1,0 +1,12 @@
+{
+  "product": "IrrigationPlugin",
+  "revitVersion": "2025",
+  "latestVersion": "1.0.1",
+  "minimumVersion": "1.0.1",
+  "releaseDate": "2026-12-10",
+  "mandatory": false,
+  "downloadUrl": "",
+  "sha256": "",
+  "releaseNotes": "Versao inicial do sistema de atualizacoes.",
+  "enabled": false
+}
