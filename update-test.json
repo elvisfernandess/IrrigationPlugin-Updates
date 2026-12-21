@@ -8,5 +8,5 @@
   "downloadUrl": "https://github.com/elvisfernandess/IrrigationPlugin-Updates/releases/download/v1.0.6-test/IrrigationPlugin_Setup_1.0.6.exe",
   "sha256": "805AAE0365408E4B7E444391FBEB4BB35B42F11F47388BBA7036002E8E48DDD9",
   "releaseNotes": "Teste controlado de atualizacao da versao 1.0.5 para 1.0.6.",
-  "enabled": true
+  "enabled": false
 }
