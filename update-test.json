@@ -1,12 +1,12 @@
 {
   "product": "IrrigationPlugin",
   "revitVersion": "2025",
-  "latestVersion": "1.0.4",
+  "latestVersion": "1.0.6",
   "minimumVersion": "1.0.1",
-  "releaseDate": "2026-12-11",
+  "releaseDate": "2026-12-20",
   "mandatory": false,
-  "downloadUrl": "",
-  "sha256": "",
-  "releaseNotes": "Testes de download, integridade e cancelamento concluidos.",
-  "enabled": false
+  "downloadUrl": "https://github.com/elvisfernandess/IrrigationPlugin-Updates/releases/download/v1.0.6-test/IrrigationPlugin_Setup_1.0.6.exe",
+  "sha256": "805AAE0365408E4B7E444391FBEB4BB35B42F11F47388BBA7036002E8E48DDD9",
+  "releaseNotes": "Teste controlado de atualizacao da versao 1.0.5 para 1.0.6.",
+  "enabled": true
 }
